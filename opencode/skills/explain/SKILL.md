@@ -1,5 +1,5 @@
 ---
-name: Study
+name: Explain
 description: Use this skill for any question about how to explain a difficult concept to a reader who meets it for the first time: what such a text should provide, how much context and history are warranted, and which mistakes recur. Also use it when drafting or reviewing an explanation of a mathematical, scientific or technical idea, when a definition must be introduced without losing the intuition behind it, or when an explanation is correct but the reader still cannot use the concept.
 ---
 
