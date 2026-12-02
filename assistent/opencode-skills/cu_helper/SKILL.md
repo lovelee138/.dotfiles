@@ -1,5 +1,5 @@
 ---
-name: CU Helper
+name: cu_helper
 description: >-
   Use this skill to manage Central University (CU, ЦУ) study materials:
   download course files and lecture recordings, find course information in
