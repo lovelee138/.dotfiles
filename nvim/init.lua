@@ -31,6 +31,13 @@ vim.g.mapleader = " "
 vim.g.maplocalleader = " "
 vim.o.hlsearch = false
 
+vim.o.pumheight = 10
+vim.o.pumborder = vim.o.winborder
+vim.o.completeopt = "menuone,noselect,fuzzy"
+vim.o.wildmode = "longest:full"
+
+
+
 -- всё для пухлых файловых менеджеров
 vim.keymap.set("n", "<leader>-", require("oil").toggle_float)
 require("mini.icons").setup()
